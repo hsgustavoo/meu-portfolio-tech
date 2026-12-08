@@ -1,36 +1,15 @@
-# 💻 Portfólio Profissional - Gustavo Silva
+# Portfólio Profissional (Versão Anterior · Arquivo)
 
-Este repositório contém o código-fonte do meu site pessoal, onde apresento minha trajetória como **Desenvolvedor Backend** e meus projetos de automação.
+> **Visualização ao vivo (GitHub Pages):** [https://hsgustavoo.github.io/meu-portfolio-tech/](https://hsgustavoo.github.io/meu-portfolio-tech/)  
+> **Portfólio oficial atual (Product Owner & Processos):** [https://www.hsgustavoo.com.br](https://www.hsgustavoo.com.br)
 
-🔗 **Acesse o site online:** [CLIQUE AQUI PARA VER](https://hsgustavoo.github.io/meu-portfolio-tech/)
+## Contexto do Projeto
+Versão anterior do meu site pessoal, preservada como marco da evolução da minha marca profissional até o lançamento da versão atual em [hsgustavoo.com.br](https://www.hsgustavoo.com.br).
 
-## 🚀 Sobre o Projeto
-O objetivo deste projeto é servir como uma vitrine centralizada para minhas habilidades técnicas, substituindo o currículo tradicional em papel por uma experiência digital e interativa.
+## Meu Papel (Concepção, Estrutura & Direção de Produto)
+- **Planejamento e arquitetura de informação:** defini as seções, hierarquia de projetos, curadoria de fotos reais e narrativa de carreira.
+- **Execução assistida:** projetei o layout, estruturei os conteúdos e dei vida às páginas com apoio de IA na codificação e ajustes diretos de interface.
 
-## 🛠️ Tecnologias Utilizadas
-O site foi construído focado em performance e responsividade, utilizando:
-* **HTML5:** Estrutura semântica.
-* **CSS3:** Estilização moderna e layout responsivo (Mobile First).
-* **JavaScript:** Interatividade dos botões e animações.
-
-## 🎨 Design System
-O visual segue o **Guia de Identidade Visual e Design System hsgustavoo v1.0**:
-* **Cores:** Azul Noite `#0B1B3A`, Azul Elétrico `#2F5BFF`, Âmbar `#FFB020`, Névoa `#F3F5FA` e Grafite `#475069` (tokens em `:root`, no `style.css`).
-* **Tipografia:** Sora Bold nos títulos e Inter no texto (Google Fonts), com Arial como alternativa.
-* **Componentes:** botões pill de 44 px, cards com raio de 16 px, tags pill, base de espaçamento de 8 px.
-* **Grid:** 12 colunas, largura máxima de 1120 px, gutter de 24 px, breakpoints em 640, 1024 e 1280 px.
-
-## 📂 Estrutura
-- `/index.html`: Página principal.
-- `/style.css`: Tokens do design system e estilos.
-- `/script.js`: Menu mobile, link ativo, barra de progresso.
-- `/assets`: Símbolo e favicon da marca.
-- `/imagens` e `/documentos`: Fotos, ilustrações e currículos.
-
-## 📬 Contato
-Gostou do portfólio? Entre em contato comigo:
-- **LinkedIn:** [Gustavo Silva](https://www.linkedin.com/in/devgustavosilva/)
-- **E-mail:** gustavohenriquesilva293@gmail.com
-
----
-*Desenvolvido por Gustavo Silva © 2026*
+## O que foi testado e ajustado
+- Corrigida referência de link do currículo para funcionamento limpo no GitHub Pages.
+- Adicionado banner de direcionamento para o portfólio oficial atual (`hsgustavoo.com.br`).
